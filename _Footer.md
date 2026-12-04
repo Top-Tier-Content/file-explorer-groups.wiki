@@ -1,0 +1,1 @@
+**File Explorer Groups** for Obsidian · © 2026 Top Tier Content · GPL-3.0 License · [Website](https://Top-Tier-Content.github.io/file-explorer-groups/) · [Source](https://github.com/Top-Tier-Content/file-explorer-groups) · Provided as is, without support
